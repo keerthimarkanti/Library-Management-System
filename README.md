@@ -1,5 +1,6 @@
 # Library-Management-System
-This project is a classic Library Management System. The application is created using Python Programming Language. This application uses **Command Line Interface**. Most of the modules are Python's inbuilt modules apart from pwinput. The functionality of the librarian and the students are mentioned in the below bullet points. 
+Developed a command-line application for managing library operations including book management, student registration, book borrowing, returns, and fine tracking.
+Implemented Object-Oriented Programming concepts and data management using Python. 
 
 ## How to execute?
 Go inside scripts folder and run the **main.py** file.
